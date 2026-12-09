@@ -54,5 +54,5 @@
 
 ## 🤝 Connect With Me
 
-- LinkedIn: [Add your LinkedIn profile URL](https://www.linkedin.com/)
+- LinkedIn: [Add your LinkedIn profile URL](https://www.linkedin.com/in/sridharan-n-3a27a3325/**?utm_source=chatgpt.com)
 - GitHub: [My GitHub Profile](https://github.com/)
