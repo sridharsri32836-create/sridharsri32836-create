@@ -7,7 +7,7 @@
   <a href="https://github.com/sridharis32836-create" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
   </a>
-</p># Hi, I'm Sridharan N 👋
+</p># Hi, I'm Sridharan N 
 
 ### Electronics & Communication Engineering Undergraduate | Aspiring Semiconductor Engineer
 
