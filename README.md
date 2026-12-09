@@ -1,4 +1,13 @@
-# Hi, I'm Sridharan N 👋
+## 🤝 Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/sridharan-n-3a27a3325/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/sridharisr32836-create" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+</p># Hi, I'm Sridharan N 👋
 
 ### Electronics & Communication Engineering Undergraduate | Aspiring Semiconductor Engineer
 
