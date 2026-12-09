@@ -1,16 +1,58 @@
-## Hi there 👋
+# Hi, I'm Sridharan N 👋
 
-<!--
-**sridharsri32836-create/sridharsri32836-create** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Electronics & Communication Engineering Undergraduate | Aspiring Semiconductor Engineer
 
-Here are some ideas to get you started:
+🎓 ECE Undergraduate at K.L.N. College of Engineering  
+💻 Interested in VLSI Design, RTL Design & Digital Electronics  
+🚀 Exploring RISC-V Architecture and Semiconductor Technology
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👨‍💻 About Me
+
+- Interested in Digital Design, RTL Design and Semiconductor Engineering.
+- Currently learning Verilog HDL and processor architecture.
+- Building hands-on projects in electronics and embedded systems.
+- Passionate about learning semiconductor technologies and solving engineering problems.
+
+## 🛠️ Technical Skills
+
+**HDL & Digital Design**
+- Verilog HDL
+- Digital Electronics
+- RTL Design (Fundamentals)
+
+**Tools**
+- Xilinx Vivado
+- Proteus
+- PSpice
+
+**Programming**
+- C++
+- Python
+
+## 🚀 Projects
+
+- **32-bit RISC-V Processor:** Developing a processor architecture using Verilog HDL.
+- **Smart Energy Meter:** Energy monitoring system using ESP32 and PZEM-004T.
+- **GridSense:** Exploring intelligent energy monitoring and appliance-level analysis.
+
+## 🏆 Achievements
+
+- 🥈 Second Prize – Nimirndhu Nill Hackathon 2026.
+- 🥇 First Prize – Technical Quiz, Dhanalakshmi Srinivasan College Symposium.
+- 🥇 First Prize – Project Expo, Thiagarajar College Mechatronics Event.
+
+## 📚 Currently Learning
+
+- RTL Design and Verification
+- Computer Architecture – RISC-V
+- VLSI Design Fundamentals
+- Semiconductor Technology
+
+---
+
+## 🤝 Connect With Me
+
+- LinkedIn: [Add your LinkedIn profile URL](https://www.linkedin.com/)
+- GitHub: [My GitHub Profile](https://github.com/)
